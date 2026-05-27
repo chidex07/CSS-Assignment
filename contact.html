@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Page</title>
+    <link rel="stylesheet" href="../all_css/style.css">
+</head>
+<body class="container" >
+    <div >
+    <h1>THis is Our Contact Page</h1>
+     <form action="index.html" method="get">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br>
+
+        <label for="phone-Number">phone Number:</label>
+        <input type="tel" id="phone-number" name="phone-number" required><br>
+
+        <label for="gender">Gender:</label><br>
+        <input type="radio" name="gender" value="Male" required>Male<br>
+        <input type="radio" name="gender" value="Female" required>Female<br>
+        <input type="radio" name="gender" value="Not-saying" required>Not saying<br>
+        <label for="email-list">Do you want to sign up for the email list?</label><br>
+        <input type="checkbox" id="email-list" name="email-list" value="Yes">
+        <label for="email-list">Yes</label><br>
+        <label for="Favorite Car" name="Favorite Car">Favorite Car:</label><br>
+        <select id="cars" name="cars"><br>
+            <option value="Volvo">volvo</option>
+            <option value="AUdi">Audi</option>
+            <option value="Mercedes">Mercedes</option>
+            <option value="BMW">BMW</option>
+        </select><br>
+        
+        
+
+        <label for="message"></label><br>
+        <textarea id="message" name="message" rows="10" cols="30" required>Please,Leave a message</textarea><br>
+
+        
+
+        <input type="submit" value="Submit">
+    </form>
+    <a href="./index.html">Go back to Home</a>
+
+    </div>
+    
+</body>
+</html>
